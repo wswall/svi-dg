@@ -36,4 +36,20 @@ esp_cad.download_file(province, city, adr_zip, 'AD')
 
 ## Project Structure
 
-...
+```
+svitl/                       # Core package
+├── __init__.py              
+├── geo.py                   # Geospatial functions
+├── gsv.py                   # Client for queries to Google Street View API
+├── classifier/              
+│   ├── config.py            # Class for storing model configuration parameters
+│   ├── data.py              # Data loading and preprocessing classes/functions
+│   ├── classifier.py        # Class for managing model training
+│   └── kf_classifier.py     # Class for managing model training with k-fold cross-validation
+└── utils/
+│   ├── cad.py               # Client for downloading data from Spanish electronic cadaster
+│   ├── common.py            # Utility functions and constants used across the project
+│   ├── ensemble.py          # Functions for ensembling predictions from multiple models
+│   ├── fr_prep.py           # Functions for preprocessing building data for France
+│   └── sp_prep.py           # Functions for preprocessing building data for Spain
+```
