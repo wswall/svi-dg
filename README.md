@@ -27,7 +27,7 @@ from svitl.utils.cad import EspCad
 
 province, city = 'foo', 'bar'
 bldg_zip = f'{province}/{city}_bu.zip'
-adr_zip = f'{province}/{city}_bu.zip'
+adr_zip = f'{province}/{city}_ad.zip'
 
 esp_cad = EspCad()
 esp_cad.download_file(province, city, bldg_zip, 'BU')
